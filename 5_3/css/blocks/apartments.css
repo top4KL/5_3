@@ -1,0 +1,102 @@
+.apartments {
+  padding: 80px 0 0;
+}
+
+.apartments__wrapper {
+  display: grid;
+  grid-template-columns: 420px 360px;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 220px;
+}
+
+.apartments__icon {
+  display: flex;
+}
+
+.apartments__icon,
+.apartments__description {
+  margin: 0 0 32px;
+}
+
+.apartments__description {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.apartments__text {
+  margin-bottom: 16px;
+  line-height: 22px;
+  font-weight: 300;
+}
+
+.apartments__list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+  margin: 0;
+  padding: 0 0 0 16px;
+}
+
+.apartments__item {
+  line-height: 22px;
+  font-weight: 300;
+}
+
+
+.apartments--modifier .apartments__content {
+  grid-column: 2;
+}
+
+.apartments--modifier .benefit {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.apartments--modifier .apartments__title {
+  font-family: Ardeco;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 60px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.apartments--modifier .apartments__description,
+.apartments__text{
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+  line-height: 22px;
+  margin-bottom: 16px;
+}
+
+.apartments--modifier .apartments__text {
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.apartments--modifier .apartments__list-item {
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.apartments--modifier .apartments__content {
+  margin-left: -60px;
+}
+
+.apartments__link {
+  width: 169px;
+  grid-column: 2;
+  display: flex;
+  justify-content: center;  
+  align-items: center; 
+  gap: 12px;
+  margin-top: 32px;
+  margin-left: -60px;
+}

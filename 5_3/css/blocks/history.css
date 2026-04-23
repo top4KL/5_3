@@ -1,0 +1,22 @@
+.history__header {
+    font-family: Ardeco;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 64px;
+    line-height: 60px;
+    text-transform: uppercase;
+    margin: 80px auto 24px;
+    display: block;
+    width: 480px;
+}
+
+.history__description {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    display: block;
+    width: 700px;
+    margin: 0 auto 32px;
+}
